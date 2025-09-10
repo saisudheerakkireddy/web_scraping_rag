@@ -1,0 +1,15 @@
+{
+  "timestamp": "2025-08-15T17:03:07.528339",
+  "vector_store_info": {
+    "status": "No collection available"
+  },
+  "config": {
+    "chunk_size": 1000,
+    "chunk_overlap": 200,
+    "embedding_model": "all-MiniLM-L6-v2",
+    "vector_db_path": "/Users/sudheerakkireddy/web_scraping_rag/data/vector_db",
+    "similarity_threshold": 0.7,
+    "max_results": 10
+  },
+  "status": "inactive"
+}
